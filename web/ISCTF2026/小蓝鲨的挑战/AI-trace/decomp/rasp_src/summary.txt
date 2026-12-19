@@ -1,0 +1,2 @@
+Summary for /home/shirobana/web/小蓝鲨的挑战/payloads/cc-rasp.jar
+Decompiled with CFR 0.152

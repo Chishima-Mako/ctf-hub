@@ -1,0 +1,9 @@
+Manifest-Version: 1.0
+Specification-Title: mchange-commons-java
+Specification-Version: 0.2.20
+Specification-Vendor: com.mchange
+Implementation-Title: mchange-commons-java
+Implementation-Version: 0.2.20
+Implementation-Vendor: com.mchange
+Implementation-Vendor-Id: com.mchange
+

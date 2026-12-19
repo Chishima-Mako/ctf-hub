@@ -1,0 +1,163 @@
+Summary for originals/reflect.jar
+Decompiled with CFR 0.152
+
+
+org.eclipse.jetty.server.session.JDBCSessionDataStore
+----------------------------
+
+doLoad(java.lang.String )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 2 blocks at once
+doExists(java.lang.String )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 2 blocks at once
+
+
+org.eclipse.jetty.server.HttpChannelState
+----------------------------
+
+onError(java.lang.Throwable )
+  Unable to fully structure code
+
+
+org.eclipse.jetty.server.HttpOutput
+----------------------------
+
+complete(org.eclipse.jetty.util.Callback )
+  Unable to fully structure code
+  Could not resolve type clashes
+close()
+  Unable to fully structure code
+flush()
+  Unable to fully structure code
+
+
+org.eclipse.jetty.server.handler.DebugHandler
+----------------------------
+
+handle(java.lang.String org.eclipse.jetty.server.Request jakarta.servlet.http.HttpServletRequest jakarta.servlet.http.HttpServletResponse )
+  Loose catch block
+
+
+org.eclipse.jetty.server.handler.ErrorHandler
+----------------------------
+
+handle(java.lang.String org.eclipse.jetty.server.Request jakarta.servlet.http.HttpServletRequest jakarta.servlet.http.HttpServletResponse )
+  Loose catch block
+
+
+org.eclipse.jetty.server.LocalConnector
+----------------------------
+
+waitForResponse(boolean long java.util.concurrent.TimeUnit )
+  Unable to fully structure code
+
+
+org.eclipse.jetty.server.MultiPartFormInputStream
+----------------------------
+
+parse()
+  Unable to fully structure code
+
+
+org.eclipse.jetty.http.HttpGenerator
+----------------------------
+
+generateResponse(org.eclipse.jetty.http.MetaData$Response boolean java.nio.ByteBuffer java.nio.ByteBuffer java.nio.ByteBuffer boolean )
+  Unable to fully structure code
+
+
+org.eclipse.jetty.http.QuotedCSVParser
+----------------------------
+
+addValue(java.lang.String )
+  Unable to fully structure code
+
+
+org.eclipse.jetty.http.RFC6265CookieParser
+----------------------------
+
+parseField(java.lang.String )
+  Unable to fully structure code
+
+
+org.eclipse.jetty.util.BlockingArrayQueue
+----------------------------
+
+remove(java.lang.Object )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [10[DOLOOP]], but top level block is 5[TRYBLOCK]
+
+
+org.eclipse.jetty.util.IteratingCallback
+----------------------------
+
+iterate()
+  Unable to fully structure code
+succeeded()
+  Unable to fully structure code
+failed(java.lang.Throwable )
+  Unable to fully structure code
+close()
+  Unable to fully structure code
+
+
+org.eclipse.jetty.util.thread.ReservedThreadExecutor
+----------------------------
+
+run()
+  Unable to fully structure code
+
+
+org.eclipse.jetty.util.thread.strategy.ProduceConsume
+----------------------------
+
+produce()
+  Unable to fully structure code
+
+
+org.eclipse.jetty.util.thread.strategy.AdaptiveExecutionStrategy
+----------------------------
+
+dispatch()
+  Unable to fully structure code
+tryProduce(boolean )
+  Unable to fully structure code
+
+
+org.eclipse.jetty.util.thread.strategy.ProduceExecuteConsume
+----------------------------
+
+produce()
+  Unable to fully structure code
+
+
+org.eclipse.jetty.util.component.AbstractLifeCycle
+----------------------------
+
+start()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 2 blocks at once
+stop()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 2 blocks at once
+
+
+org.eclipse.jetty.io.ssl.SslConnection
+----------------------------
+
+fill(java.nio.ByteBuffer )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [8[TRYBLOCK]], but top level block is 39[CASE]
+flush(java.nio.ByteBuffer[] )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [7[TRYBLOCK], 8[TRYBLOCK], 6[TRYBLOCK]], but top level block is 36[SWITCH]
+
+
+org.eclipse.jetty.io.AbstractEndPoint
+----------------------------
+
+shutdownInput()
+  Unable to fully structure code
+shutdownOutput()
+  Unable to fully structure code
+
+
+org.objectweb.asm.signature.SignatureReader
+----------------------------
+
+parseType(java.lang.String int org.objectweb.asm.signature.SignatureVisitor )
+  Unable to fully structure code
