@@ -146,6 +146,6 @@ curl "$B/portal/public/file/getImg?path=..%252F..%252F..%252Ftmp%252Fportal%252F
 
 ## 附：工具脚本
 
-- `/home/shirobana/web/enc.js`：AES 加密 path/data 生成器（node）。
-- `/home/shirobana/web/app_stolen.py`：通过双重编码读取的服务端源码。
-- `/home/shirobana/web/aes.js`：官方前端 AES 实现。
+- `enc.js`：AES 加密 path/data 生成器（node）。
+- `app_stolen.py`：通过双重编码读取的服务端源码。
+- `aes.js`：官方前端 AES 实现。
