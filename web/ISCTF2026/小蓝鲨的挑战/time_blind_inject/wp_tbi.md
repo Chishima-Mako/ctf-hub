@@ -1,9 +1,7 @@
 # 时间盲注：从探测到取 flag
 
-> 由 `wp_tbi.txt` 转换而来，保留原文结构与代码文件名标注。
-
 打开容器有 /cc、/random、/reflect 三道入口，发几条请求测试全部 303 See Other，并发现是Jetty服务器。由于 /reflect 接口提供 latch.jar 的下载，先拉取查看其中的类。
-![Carrier.png](trace/Carrier.png)
+![Carrier.png](../trace/Carrier.png)
 
 或者更直接地，用工具反编译：
 ```bash
@@ -57,7 +55,7 @@ java -cp originals/latch.jar:time_blind_inject/classes Gen time_blind_inject/cla
 ```
 
 分别向三道门发送：
-![test.png](trace/test.png)
+![test.png](../trace/test.png)
 
 发现 /cc、/random 没有执行，而 /reflect 存在时间盲注。因而我们可以如法炮制地向 /reflect 发送 payload 并通过响应时间间接进行判断。
 先进行定位，发现环境变量中存在flag，然后直接扫描环境变量读取其中的flag，并通过时间盲注进行回显。回显采取的策略为把每个字符拆成两个 4-bit 半字节，每个半字节用 300ms 一档的时延来表示：
@@ -72,7 +70,7 @@ java -cp originals/latch.jar:time_blind_inject/classes Gen time_blind_inject/cla
 ```
 
 再在本地编写py脚本将响应时间还原成字符并进行拼接：
-![time.png](trace/time.png)
+![time.png](../trace/time.png)
 
 这种方法虽然原理简单、操作单一，但在实际操作中可能会面临网络开销抖动大、响应时间不稳定等问题，造成还原的字符时间误差大甚至不准确，因而调试过程十分繁琐。并且时间盲注所花费的时间成本不可忽略，因此虽然在特定情况下可行，但不适合作为该题的正规解法。
-![error.png](trace/error.png "失败的尝试")
+![error.png](../trace/error.png "失败的尝试")

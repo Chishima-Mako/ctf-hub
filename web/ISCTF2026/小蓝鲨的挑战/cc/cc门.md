@@ -45,7 +45,7 @@ CC1、`Carrier`+`SpeakNote`、ZipListCC2 都是**失败的尝试**，不是"另�
 
 ### 1.2 `readObject()`：按类名自动回调
 
-这是反序列化最核心的机制，四个字拆开讲：**"按类名"**决定调谁的钩子，**"自动"**意思是你没写调用代码、JDK 自己调。
+这是反序列化最核心的机制，四个字拆开讲：**"按类名"** 决定调谁的钩子，**"自动"** 意思是你没写调用代码、JDK 自己调。
 
 ```mermaid
 flowchart TD
@@ -214,7 +214,7 @@ flowchart TD
     E --> F[FactoryTransformer.transform]
     F --> G[InstantiateFactory.create<br/>→ Constructor.newInstance]
     G --> H[new ShelfNote<br/>构造器置 SPOKEN=TRUE]
-    H --> I[doPost: spoken() 读 TRUE<br/>→ submit cc → 点亮]
+    H --> I["doPost: spoken() 读 TRUE"<br/>→ submit cc → 点亮]
 ```
 
 生成器 `AI-trace/codes/probe/MakeCC6.java`（逐句对应上图）：

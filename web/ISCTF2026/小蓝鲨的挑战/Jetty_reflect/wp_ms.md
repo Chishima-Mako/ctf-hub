@@ -19,7 +19,7 @@
   }
 ```
 
-![memory_shell.png：内存马回显建立后列目录、读取 flag](trace/memory_shell.png)
+![memory_shell.png：内存马回显建立后列目录、读取 flag](../trace/memory_shell.png)
 
 也可以从线程中的环境变量读：
-![env.png](trace/env.png)
+![env.png](../trace/env.png)
